@@ -21,11 +21,27 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: "Complaint Radar", description: "What US bank customers complain about, and a model that routes each complaint to the right team." },
 };
 
+// Structured data (JSON-LD) so search engines and AI assistants know what this site is and who built it
+const JSON_LD = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "Complaint Radar",
+  url: "https://cfpb-complaint-radar.vercel.app",
+  description: "A Databricks lakehouse project on US consumer finance complaints: routing complaints with text classification, finding themes with topic modeling, LLM summaries and a complaints assistant.",
+  author: {
+    "@type": "Person",
+    name: "Aditya Khetarpal",
+    url: "https://adityakhetarpal.vercel.app",
+    sameAs: ["https://github.com/AdityaKhetarpal", "https://www.linkedin.com/in/adityakhetarpal"],
+  },
+};
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const h = overview.headline;
   return (
     <html lang="en">
       <body>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }} />
         <a className="skip" href="#main">Skip to content</a>
         <Nav />
         <main id="main" tabIndex={-1}>{children}</main>

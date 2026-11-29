@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { overview, n, dateName, monthName } from "@/lib/data";
 
-export const metadata: Metadata = { title: "How it's built", description: "The Databricks lakehouse behind Complaint Radar: Unity Catalog tables, MLflow, Genie, AI/BI and the GitHub Actions pipeline." };
+export const metadata: Metadata = { alternates: { canonical: "/method" }, title: "How it's built", description: "The Databricks lakehouse behind Complaint Radar: Unity Catalog tables, MLflow, Genie, AI/BI and the GitHub Actions pipeline." };
 
 const REPO = "https://github.com/AdityaKhetarpal/complaint-radar";
 

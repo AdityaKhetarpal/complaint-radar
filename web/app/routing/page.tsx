@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Bars from "@/components/Bars";
 import { model, overview, n, pct, modelLabel } from "@/lib/data";
 
-export const metadata: Metadata = { title: "Routing model", description: "Text classification of US consumer finance complaints: TF-IDF models tracked in MLflow, a baseline, and an LLM zero-shot comparison." };
+export const metadata: Metadata = { alternates: { canonical: "/routing" }, title: "Routing model", description: "Text classification of US consumer finance complaints: TF-IDF models tracked in MLflow, a baseline, and an LLM zero-shot comparison." };
 
 export default function Routing() {
   const best = model.scores[0];

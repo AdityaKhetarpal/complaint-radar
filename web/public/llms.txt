@@ -1,0 +1,21 @@
+# Complaint Radar
+
+> A Databricks lakehouse project on US consumer finance (CFPB) complaints: routing complaints with text classification, finding themes with topic modeling, LLM summaries and a complaints assistant.
+
+Built by Aditya Khetarpal (portfolio: https://adityakhetarpal.vercel.app). Source code: https://github.com/AdityaKhetarpal/complaint-radar
+
+## Pages
+
+- [Overview](https://cfpb-complaint-radar.vercel.app/): What US bank customers complain about, at a glance
+- [Ask the data](https://cfpb-complaint-radar.vercel.app/ask): Plain-English questions answered with SQL over the gold tables
+- [Routing model](https://cfpb-complaint-radar.vercel.app/routing): Text classification that sends each complaint to the right product team
+- [Themes](https://cfpb-complaint-radar.vercel.app/themes): Complaint themes found by topic modeling, named and summarised by an LLM
+- [Companies](https://cfpb-complaint-radar.vercel.app/companies): How companies respond to complaints
+- [Complaints assistant](https://cfpb-complaint-radar.vercel.app/assistant): Retrieval-augmented answers from real complaints, with checked citations
+- [How it's built](https://cfpb-complaint-radar.vercel.app/method): The Databricks lakehouse: Unity Catalog, MLflow, Genie and the pipeline
+
+## About the author
+
+- [Aditya Khetarpal, portfolio](https://adityakhetarpal.vercel.app): data, business and AI analyst projects
+- [GitHub](https://github.com/AdityaKhetarpal)
+- [LinkedIn](https://www.linkedin.com/in/adityakhetarpal)

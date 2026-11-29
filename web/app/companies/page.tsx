@@ -3,7 +3,7 @@ import CompanyTable from "@/components/CompanyTable";
 import Bars from "@/components/Bars";
 import { companies, overview, pct, n, monthName } from "@/lib/data";
 
-export const metadata: Metadata = { title: "Companies", description: "How companies respond to US consumer finance complaints: answered on time, closed with relief, explanation only." };
+export const metadata: Metadata = { alternates: { canonical: "/companies" }, title: "Companies", description: "How companies respond to US consumer finance complaints: answered on time, closed with relief, explanation only." };
 
 export default function Companies() {
   const rows = companies.companies;

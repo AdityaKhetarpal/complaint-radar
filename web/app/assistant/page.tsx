@@ -2,7 +2,7 @@ import Redacted from "@/components/Redacted";
 import type { Metadata } from "next";
 import { assistant, overview, dateName } from "@/lib/data";
 
-export const metadata: Metadata = { title: "Complaints assistant", description: "Retrieval-augmented answers about US consumer finance complaints, with every citation checked." };
+export const metadata: Metadata = { alternates: { canonical: "/assistant" }, title: "Complaints assistant", description: "Retrieval-augmented answers about US consumer finance complaints, with every citation checked." };
 
 // turn "[1234567]" citations into links to the quoted complaint below the answer
 function withLinks(text: string, qi: number) {

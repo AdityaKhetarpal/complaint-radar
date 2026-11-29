@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { ask } from "@/lib/data";
 
-export const metadata: Metadata = { title: "Ask the data", description: "Plain-English questions answered with SQL over the gold tables, the same trusted queries used in the Databricks Genie space." };
+export const metadata: Metadata = { alternates: { canonical: "/ask" }, title: "Ask the data", description: "Plain-English questions answered with SQL over the gold tables, the same trusted queries used in the Databricks Genie space." };
 
 const fmt = (v: string | number | null, col: string) =>
   v == null ? "–" : col === "year" ? String(v) : typeof v === "number" ? (Number.isInteger(v) || Math.abs(v) >= 1000 ? Math.round(v).toLocaleString("en-US") : v.toFixed(1)) : v;

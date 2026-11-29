@@ -7,6 +7,9 @@ import IssueExplorer from "@/components/IssueExplorer";
 import { LINKS, QUESTION } from "@/lib/links";
 import { overview, model, topics, compact, n, pct, monthName, modelLabel } from "@/lib/data";
 
+// The home page is the canonical address for "/" (each page sets its own)
+export const metadata = { alternates: { canonical: "/" } };
+
 
 export default function Home() {
   const { headline: h, monthly, products, issues, growth } = overview;

@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import LineChart from "@/components/LineChart";
 import { topics, overview, n, pct, dateName } from "@/lib/data";
 
-export const metadata: Metadata = { title: "Themes", description: "Themes in US consumer finance complaints found by topic modeling (NMF), named and summarised by an LLM." };
+export const metadata: Metadata = { alternates: { canonical: "/themes" }, title: "Themes", description: "Themes in US consumer finance complaints found by topic modeling (NMF), named and summarised by an LLM." };
 
 export default function Themes() {
   const list = topics.topics.filter((t) => t.topic >= 0);
